@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\BookingController;
 use Illuminate\Support\Facades\Route;
 
-// Le route verranno aggiunte nei task successivi.
+Route::post('rooms/{room}/bookings', [BookingController::class, 'store'])->name('rooms.bookings.store');
